@@ -1,0 +1,16 @@
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.log
+*.pid
+.DS_Store
+.env
+.git
+.gitignore
+*.md
+backend.log
+frontend.log

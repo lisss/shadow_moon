@@ -1,0 +1,22 @@
+#!/bin/bash
+
+RECIPIENT="${1:-}"
+
+if [ -z "$RECIPIENT" ]; then
+    echo "📧 Sending moon phase email (using RECIPIENT_EMAIL)..."
+else
+    echo "📧 Sending moon phase email to: $RECIPIENT"
+fi
+echo ""
+
+cd backend
+source ../venv/bin/activate
+
+if [ -z "$RECIPIENT" ]; then
+    python send_moon.py
+else
+    python send_moon.py "$RECIPIENT"
+fi
+
+echo ""
+echo "✅ Done!"

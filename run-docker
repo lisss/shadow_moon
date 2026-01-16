@@ -1,0 +1,21 @@
+#!/bin/bash
+
+echo "🌙 Starting Shadow Moon with Docker..."
+echo ""
+
+if ! command -v docker &> /dev/null; then
+    echo "Install from: https://www.docker.com/get-started"
+    exit 1
+fi
+
+if ! command -v docker-compose &> /dev/null; then
+    echo "Install from: https://docs.docker.com/compose/install/"
+    exit 1
+fi
+
+echo "🐳 Starting containers..."
+docker-compose up -d
+
+echo ""
+echo "🌐 Frontend: http://localhost:3000"
+echo "🔌 Backend API: http://localhost:5555"
