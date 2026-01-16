@@ -1,6 +1,6 @@
 # 🌙 Shadow Moon
 
-sending my loved human moon phase updates every day/ it means nothing, but just fun
+sending my beloved human moon phase updates every day. it means nothing, but just fun
 
 **TL;DR:** `./start.sh` then open http://localhost:3000
 
