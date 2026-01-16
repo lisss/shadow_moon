@@ -1,6 +1,6 @@
 # 🌙 Shadow Moon
 
-Send your partner beautiful moon phase updates every day. Because no matter where you are, you're always under the same moon.
+sending my loved human moon phase updates every day/ it means nothing, but just fun
 
 **TL;DR:** `./start.sh` then open http://localhost:3000
 
@@ -8,8 +8,8 @@ See all commands: `make help`
 
 ## What This Does
 
-- Shows the current moon phase with a beautiful visualization
-- Sends daily moon updates to your partner via email
+- Shows the current moon phase with a visualization
+- Sends daily moon updates to a human via their email
 - Runs automatically every day at whatever time you choose
 
 ## Get Started
